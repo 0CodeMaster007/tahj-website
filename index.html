@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TAHJ: The Art of Harmony and Jams. A mobile music studio and collaboration platform for independent artists.">
+<title>TAHJ | The Art of Harmony and Jams</title>
+<style>
+:root {
+  --bg:#08060f;
+  --panel:#151023;
+  --gold:#f5b841;
+  --purple:#9d4edd;
+  --cyan:#00b4d8;
+  --white:#f8fafc;
+  --muted:#b4b0c7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--white);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  line-height:1.7;
+}
+header{
+  position:sticky;top:0;z-index:10;
+  background:rgba(8,6,15,.96);
+  border-bottom:1px solid #352343;
+  padding:16px 6%;
+  display:flex;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;gap:15px;
+}
+.logo{font-size:26px;font-weight:900;letter-spacing:3px;color:var(--gold)}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+section{max-width:1100px;margin:auto;padding:75px 25px}
+.hero{
+  max-width:none;text-align:center;padding:110px 25px;
+  background:radial-gradient(ellipse at top, #432052 0%, #151023 40%, #08060f 80%);
+}
+.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(38px,7vw,70px);line-height:1.1;margin:20px 0;color:var(--gold)}
+h2{font-size:32px;margin:12px 0 22px}
+h3{color:var(--gold);margin-bottom:10px}
+p{color:var(--muted);margin-bottom:16px}
+.hero p{max-width:720px;margin:20px auto 30px;font-size:19px}
+.btn{
+ display:inline-block;padding:13px 24px;border-radius:8px;
+ background:var(--gold);color:#100b17;text-decoration:none;
+ font-weight:800;margin:6px
+}
+.btn.alt{background:transparent;color:var(--white);border:1px solid var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{
+ background:var(--panel);border:1px solid #352343;
+ border-radius:13px;padding:25px;
+}
+.card p{font-size:15px}
+.story{border-left:4px solid var(--gold);padding:25px;background:var(--panel);border-radius:10px}
+ul{padding-left:22px;color:var(--muted)}
+li{margin-bottom:10px}
+table{width:100%;border-collapse:collapse;background:var(--panel)}
+th,td{text-align:left;padding:15px;border-bottom:1px solid #352343}
+th{color:var(--gold)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:25px}
+input,select,textarea{
+ width:100%;padding:13px;margin:7px 0 15px;
+ background:#08060f;border:1px solid #49345a;
+ border-radius:7px;color:white;font:inherit
+}
+label{color:var(--muted);font-size:14px}
+button{cursor:pointer;border:0}
+footer{border-top:1px solid #352343;padding:40px 20px;text-align:center}
+footer p{font-size:13px}
+a.email{color:var(--cyan);overflow-wrap:anywhere}
+.notice{padding:18px;border:1px solid #76542b;border-radius:8px;margin-bottom:25px;background:#17111b}
+@media(max-width:600px){
+ header{justify-content:center}
+ nav{justify-content:center}
+ section{padding:55px 20px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">TAHJ</div>
+  <nav>
+    <a href="#founder">Founder</a>
+    <a href="#platform">Platform</a>
+    <a href="#impact">Impact</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#funding">Funding</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">TAHJ Technologies · Music Technology</div>
+  <h1>The Art of Harmony and Jams</h1>
+  <h2>Your voice. Your music. Your community.</h2>
+  <p>A mobile recording studio and music collaboration platform for iOS and Android, designed to bring singers, producers, and independent music creators together.</p>
+  <a class="btn" href="#roadmap">Explore Our Roadmap</a>
+  <a class="btn alt" href="#contact">Partner With Us</a>
+  <p style="margin-top:35px">TAHJ was born from a personal setback, developed through a passion for music, and built around the belief that everyone deserves an opportunity to create.</p>
+</section>
+
+<section id="founder">
+  <div class="eyebrow">Meet the Founder</div>
+  <h2>Built From Resilience, Driven by Music</h2>
+  <div class="story">
+    <p>My journey to building TAHJ started on the road—relocating from Houston, Texas, through New Orleans, Louisiana, and finally to New York City to pursue my dream of becoming an R&B recording artist and performer.</p>
+    <p>While working toward that goal in New York, an unexpected accident left me with a broken elbow. Overnight, the physical reality of my injury made standard rehearsals and live performances impossible.</p>
+    <p>Unable to rehearse or step onto a stage, I needed a way to keep creating, arranging harmonies, and collaborating with other musicians directly from my phone.</p>
+    <p>What began as a personal creative outlet during recovery evolved into a much larger vision: building an accessible mobile studio and supportive community so no artist is locked out of making music because of studio costs, equipment barriers, or life setbacks.</p>
+    <h3>Wendell Jackson Jr. (Tahj Banks)</h3>
+    <p>Founder and Creator of TAHJ · New York, NY</p>
+  </div>
+</section>
+
+<section id="platform">
+  <div class="eyebrow">The Platform</div>
+  <h2>What TAHJ Does</h2>
+  <p>TAHJ combines mobile vocal tools with a dedicated network for independent creators.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Mobile Recording</h3>
+      <p>Record vocals directly from a phone with streamlined recording and vocal layering tools.</p>
+    </div>
+    <div class="card">
+      <h3>Live Vocal Effects</h3>
+      <p>Use creative vocal processing and curated sound presets to shape your tone without expensive studio hardware.</p>
+    </div>
+    <div class="card">
+      <h3>COLLAB</h3>
+      <p>Bring artists together to create music across distances, sharing takes, harmonies, and production ideas.</p>
+    </div>
+    <div class="card">
+      <h3>Artist & Producer Community</h3>
+      <p>Connect creators, share music, discover collaborators, and build relationships inside a creative ecosystem.</p>
+    </div>
+  </div>
+</section>
+
+<section id="impact">
+  <div class="eyebrow">Vision & Community Impact</div>
+  <h2>Lowering Barriers for Independent Creators</h2>
+  <p>Professional studio time and audio engineering remain out of reach for countless talented artists. TAHJ is built to help change that equation.</p>
+  <div class="grid">
+    <div class="card"><h3>Accessibility</h3><p>Make music creation more accessible by turning smartphones into capable vocal studios.</p></div>
+    <div class="card"><h3>Opportunity</h3><p>Reduce barriers for independent artists without expensive studio equipment or industry connections.</p></div>
+    <div class="card"><h3>Connection</h3><p>Connect singers and producers so vocalists can find beats and producers can discover authentic voices.</p></div>
+    <div class="card"><h3>Community</h3><p>Build a judgment-free, family-style creative community where artists support one another.</p></div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="eyebrow">Transparent Progress</div>
+  <h2>Product Development & Roadmap</h2>
+  <p>We believe grant reviewers and partners deserve transparency about what has been developed, what is being refined, and what funding will unlock.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Developed & Tested</h3>
+      <ul>
+        <li>Core mobile application architecture for iOS and Android workflows.</li>
+        <li>Initial mobile vocal recording capture and playback pipeline tested in working builds.</li>
+        <li>Foundational interface and creator navigation.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Currently Improving</h3>
+      <ul>
+        <li>Audio latency and recording clarity across mobile hardware.</li>
+        <li>Live vocal effects and multi-track session stability.</li>
+        <li>COLLAB file sharing and session handoff.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Future Development</h3>
+      <ul>
+        <li>Full public rollout of the Artist and Producer discovery feed.</li>
+        <li>Expanded cloud storage for collaborative sessions.</li>
+        <li>Cross-device quality assurance and official app store releases.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="funding">
+  <div class="eyebrow">Use of Funds</div>
+  <h2>Initial Funding Requirements</h2>
+  <p>Grant and seed funding will support legal establishment, app distribution, technical reliability, and community launch.</p>
+  <div style="overflow-x:auto">
+  <table>
+    <thead><tr><th>Funding Priority</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td>Business Formation</td><td>LLC registration and legal setup for TAHJ Technologies.</td></tr>
+      <tr><td>Apple Enrollment</td><td>Apple Developer Program enrollment for iOS distribution.</td></tr>
+      <tr><td>Google Enrollment</td><td>Google Play Developer registration for Android distribution.</td></tr>
+      <tr><td>Development</td><td>Mobile recording engine and collaboration improvements.</td></tr>
+      <tr><td>Testing</td><td>Cross-device audio compatibility and quality assurance.</td></tr>
+      <tr><td>Infrastructure</td><td>Cloud hosting, audio storage, and backend maintenance.</td></tr>
+      <tr><td>Launch</td><td>Marketing and independent artist outreach.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="eyebrow">Connect With Us</div>
+  <h2>Grant, Mentorship & Partnership Inquiries</h2>
+  <p>Are you a grant reviewer, startup mentor, investor, or music-industry partner interested in supporting TAHJ? Contact founder Wendell Jackson Jr. (Tahj Banks).</p>
+  <div class="contact">
+    <div class="card">
+      <h3>Send an Inquiry</h3>
+      <form id="contactForm">
+        <label>Your Name</label>
+        <input id="name" required>
+        <label>Organization / Affiliation</label>
+        <input id="organization">
+        <label>Email Address</label>
+        <input id="email" type="email" required>
+        <label>Area of Interest</label>
+        <select id="interest">
+          <option>Grant / Funding Review</option>
+          <option>Startup Mentorship / Incubator</option>
+          <option>Music Industry Partnership</option>
+          <option>Early Access / Artist Testing</option>
+        </select>
+        <label>Message</label>
+        <textarea id="message" rows="5" required></textarea>
+        <button class="btn" type="submit">Send Inquiry</button>
+      </form>
+    </div>
+    <div class="card">
+      <h3>Direct Founder Contact</h3>
+      <p>For grant reviews, product demonstrations, or partnerships, contact:</p>
+      <p><a class="email" href="mailto:theartofharmonyandjams@hotmail.com">theartofharmonyandjams@hotmail.com</a></p>
+      <h3>Wendell Jackson Jr. (Tahj Banks)</h3>
+      <p>Founder · TAHJ Technologies</p>
+      <p>Mobile Music-Tech & Independent Creator Ecosystem</p>
+      <p>New York, NY</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="notice">
+    <strong>Entity Status Notice:</strong>
+    TAHJ Technologies is currently a proposed business name under pre-formation development and is not yet a registered Limited Liability Company (LLC). Formal LLC registration is a primary milestone in the initial funding plan.
+  </div>
+  <p>© 2026 TAHJ — The Art of Harmony and Jams.</p>
+  <p>Created by Wendell Jackson Jr. (Tahj Banks) · New York, NY</p>
+  <p>Contact: theartofharmonyandjams@hotmail.com</p>
+</footer>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const subject = encodeURIComponent('TAHJ Website Inquiry: ' + document.getElementById('interest').value);
+  const body = encodeURIComponent(
+    'Name: ' + document.getElementById('name').value +
+    '\nOrganization: ' + document.getElementById('organization').value +
+    '\nEmail: ' + document.getElementById('email').value +
+    '\nInterest: ' + document.getElementById('interest').value +
+    '\n\nMessage:\n' + document.getElementById('message').value
+  );
+  window.location.href = 'mailto:theartofharmonyandjams@hotmail.com?subject=' + subject + '&body=' + body;
+});
+</script>
+</body>
+</html>
